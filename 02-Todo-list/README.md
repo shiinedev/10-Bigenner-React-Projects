@@ -1,8 +1,52 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# React Todo List Project 📝⚛️  
 
-Currently, two official plugins are available:
+A simple React Todo List application to manage your tasks efficiently. This project is designed to help beginners practice React concepts such as state, props, and component-based architecture.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+## 🌟 Features  
+
+- Add new tasks to your todo list.  
+- Mark tasks as completed or pending.  
+- Delete tasks from the list.  
+- Responsive and user-friendly UI.  
+
+
+
+
+
+---
+
+## 📦 Installation  
+
+1. Clone the repository:  
+   ```bash
+   git clone https://github.com/shiinedev/10-Bigenner-React-Projects.git
+   ```  
+2. Navigate to the `02-Todo-list` directory:  
+   ```bash
+   cd 10-Bigenner-React-Projects/02-Todo-list
+   ```  
+3. Install dependencies:  
+   ```bash
+   npm install
+   ```  
+
+---
+
+## 🚀 Usage  
+
+Run the project:  
+```bash
+npm start
+```  
+Open your browser and navigate to `http://localhost:3000` to see the Todo List in action.
+
+
+
+---
+
+## ✨ Acknowledgments  
+
+- Inspired by beginner React tutorials and practical exercises.  

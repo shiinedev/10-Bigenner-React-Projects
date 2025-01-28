@@ -28,7 +28,7 @@ const FormValidation = () => {
 
     const handleSubmit = (e) =>{
         e.preventDefault();
-        
+   
         if(state.name.trim()){
             setErrorName("");
         }else{
@@ -55,7 +55,7 @@ const FormValidation = () => {
         }
 
 
-        if(state.name.trim() && state.email.trim() && state.password.trim() && state.confirmPassword.trim()){
+        if(state.name.trim() && state.email.trim() && state.password.trim() && state.confirmPassword.trim() === state.password.trim()){
             alert("successfully user registration!");
             dispatch({type:"reset"})
         }

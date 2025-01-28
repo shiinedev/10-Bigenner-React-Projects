@@ -1,14 +1,28 @@
-import {useState} from 'react'
+import {useState,useEffect} from 'react'
 import Data from "./TestimonialsData"
 const Testimonials = () => {
 
     const[index,setIndex] = useState(0);
     const [currentTestimonial,setCurrentTestimonial] = useState(Data[index]);
 
+    useEffect(()=>{
+       const time =  setTimeout(() =>{
+            next();
+            setCurrentTestimonial(prev =>({...prev,id:prev.id+1}));
+            console.log(currentTestimonial);
+            
+            
+        },10000);
+
+        return () => clearTimeout(time);
+        
+    },[currentTestimonial])
+
     const next = () =>{
-     
+            
             setIndex((index + Data.length -1 ) % Data.length);
             setCurrentTestimonial(Data[index]);
+       
         
        
     }

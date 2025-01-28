@@ -1,3 +1,4 @@
+import FormValidation from "./formValidation"
 import HideSearchBar from "./HideSearchBar"
 
 
@@ -6,7 +7,8 @@ function App() {
 
   return (
    <>
-   <HideSearchBar />
+   {/* <HideSearchBar /> */}
+   <FormValidation />
    </>
   )
 }
